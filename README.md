@@ -14,6 +14,9 @@ and GDP figures for the selected countries.
 
 ---
 
+<img width="267" height="234" alt="OIP (2)" src="https://github.com/user-attachments/assets/3839606b-29f7-4404-9afd-7b3c3270570b" />
+
+
 ## Features
 
 - Select a range of years with a slider
