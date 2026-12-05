@@ -93,4 +93,4 @@ the source here with the download date.
 
 ## Author
 
-**Manoj** — [GitHub](https://github.com/manoj22-jd)
+[GitHub](https://github.com/manoj22-jd)
