@@ -1,4 +1,6 @@
-# 📊 GDP Dashboard
+<div align="center">
+   
+   # 📊 GDP Dashboard
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-e11d2e?style=for-the-badge&logo=streamlit&logoColor=white)
