@@ -70,16 +70,6 @@ gdp-dashboard/
 
 ---
 
-## Deploying on Streamlit Community Cloud
-
-1. Push this project to a public GitHub repository.
-2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app**, choose your repository and branch, and set the main file to
-   `streamlit_app.py`.
-4. Click **Deploy**. The first build takes a few minutes.
-
----
-
 ## Tech stack
 
 - Python 3.11
