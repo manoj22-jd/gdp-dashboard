@@ -1,96 +1,94 @@
-<div align="center">
-   
-   # 📊 GDP Dashboard
+<!-- GDP DASHBOARD — CYBER PROFILE README --><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=35&duration=2500&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=GDP.DASHBOARD.EXE;GLOBAL+ECONOMIC+INTELLIGENCE;DATA+%2F+ANALYSIS+%2F+VISUALIZATION" /><br/>[ SYSTEM INITIALIZED ] — GLOBAL ECONOMIC DATA TERMINAL
 
-![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-e11d2e?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data-150458?style=for-the-badge&logo=pandas&logoColor=white)
+</div>---
 
-A simple interactive dashboard built with **Streamlit** that lets you explore the
-**GDP (Gross Domestic Product)** of different countries over time.
+<table>
+<tr>
+<td width="58%" valign="top">"GDP.DASHBOARD.EXE"
 
-You pick a range of years and one or more countries, and the app shows a line chart
-and GDP figures for the selected countries.
+SYSTEM:
+  name: GDP Dashboard
+  type: Data Analytics Platform
+  status: Operational
 
----
+MISSION:
+  - Explore global GDP
+  - Analyze economic trends
+  - Compare countries
+  - Visualize historical data
 
-<img width="267" height="234" alt="OIP (2)" src="https://github.com/user-attachments/assets/3839606b-29f7-4404-9afd-7b3c3270570b" />
+CORE_ENGINE:
+  language: Python
+  framework: Streamlit
+  processing: Pandas
 
+DATA_SOURCE:
+  provider: World Bank
+  coverage: 1960-2022
 
-## Features
+"// SYSTEM CAPABILITIES"
 
-- Select a range of years with a slider
-- Select one or more countries from a list
-- Line chart of GDP over the chosen years
-- GDP values for the first and last year, with the growth between them
+- Global GDP exploration
+- Interactive country selection
+- Historical economic analysis
+- Dynamic year filtering
+- GDP comparison
+- Economic growth visualization
 
----
+</td>
+<td width="42%" align="center" valign="middle"><img src="https://img.shields.io/badge/GLOBAL-ECONOMY-00FF9C?style=for-the-badge&labelColor=050505"/><br/><br/>
 
-## Project structure
+<img src="https://img.shields.io/badge/DATA-ANALYTICS-00D9FF?style=for-the-badge&labelColor=050505"/><br/><br/>
 
-```
-gdp-dashboard/
-├── streamlit_app.py        # The dashboard app
-├── data/
-│   └── gdp_data.csv        # GDP data
-├── requirements.txt        # Python libraries needed
-└── README.md
-```
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&labelColor=050505"/><br/><br/>
 
-> If your file names are different (for example `app.py` instead of
-> `streamlit_app.py`), change them here and in the commands below.
+   ┌───────────────┐
+   │   GDP ENGINE  │
+   ├───────────────┤
+   │  DATA LOADED  │
+   │  CHART READY  │
+   │  ANALYSIS OK  │
+   └───────────────┘
 
----
+</td>
+</tr>
+</table>---
 
-## How to run locally
+<div align="center">"TECHNOLOGY MATRIX"
 
-1. Clone this repository and open a terminal in the project folder:
+<img src="https://skillicons.dev/icons?i=python,git,github" /><img src="https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=flat-square&logo=streamlit"/>
+<img src="https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=flat-square&logo=pandas"/></div>---
 
-   ```bash
-   git clone https://github.com/manoj22-jd/gdp-dashboard.git
-   cd gdp-dashboard
-   ```
+"PROJECT ACCESS"
 
-2. Create and activate a virtual environment:
+git clone https://github.com/manoj22-jd/gdp-dashboard.git
 
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate        # Windows
-   # source venv/bin/activate   # macOS / Linux
-   ```
+cd gdp-dashboard
 
-3. Install the libraries:
+pip install -r requirements.txt
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+python -m streamlit run streamlit_app.py
 
-4. Start the app:
+"DATA SOURCE"
 
-   ```bash
-   python -m streamlit run streamlit_app.py
-   ```
+World Bank Open Data
 
-5. The app opens at `http://localhost:8501`.
+https://data.worldbank.org/
 
----
+Indicator: GDP (current US$)
 
-## Tech stack
+Indicator Code: NY.GDP.MKTP.CD
 
-- Python 3.11
-- Streamlit
-- Pandas
-- Data file: `data/gdp_data.csv`
-
----
-
-## Data
-
-GDP figures are read from `data/gdp_data.csv`. If you use World Bank data, credit
-the source here with the download date.
+Coverage: 1960–2022
 
 ---
 
-## Author
+<div align="center">"GITHUB PROJECT MONITOR"
 
-[GitHub](https://github.com/manoj22-jd)
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=manoj22-jd&repo=gdp-dashboard&theme=transparent&title_color=00FF9C&text_color=FFFFFF&icon_color=00FF9C&border_color=00FF9C"/><br/><br/>
+
+EXPLORE DATA. DECODE THE ECONOMY.
+
+"END OF TRANSMISSION // GDP SYSTEM ONLINE"
+
+</div>
