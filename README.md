@@ -1,4 +1,4 @@
-🌍 GDP DASHBOARD — GLOBAL ECONOMIC ANALYTICS
+# 🌍 GDP DASHBOARD — GLOBAL ECONOMIC ANALYTICS
 
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=900&color=00E6A0&center=true&vCenter=true&width=750&lines=GDP+DASHBOARD.EXE;GLOBAL+ECONOMIC+INTELLIGENCE;DATA+ANALYSIS+%7C+VISUALIZATION;EXPLORE+THE+GLOBAL+ECONOMY" alt="GDP Dashboard"/>INTERACTIVE GLOBAL GDP DATA ANALYTICS PLATFORM
 
