@@ -1,188 +1,138 @@
+🌍 GDP DASHBOARD — GLOBAL ECONOMIC ANALYTICS
 
-🌍 GDP DASHBOARD
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=900&color=00E6A0&center=true&vCenter=true&width=750&lines=GDP+DASHBOARD.EXE;GLOBAL+ECONOMIC+INTELLIGENCE;DATA+ANALYSIS+%7C+VISUALIZATION;EXPLORE+THE+GLOBAL+ECONOMY" alt="GDP Dashboard"/>INTERACTIVE GLOBAL GDP DATA ANALYTICS PLATFORM
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1000&color=00E6A0&center=true&vCenter=true&width=750&lines=GDP+DASHBOARD+%7C+GLOBAL+ECONOMY;ECONOMIC+DATA+ANALYTICS;EXPLORE+%E2%80%A2+ANALYZE+%E2%80%A2+VISUALIZE" />A GLOBAL ECONOMIC DATA ANALYTICS & VISUALIZATION PLATFORM
+Explore Economic Trends • Compare Countries • Understand Global Growth
 
-<img src="https://img.shields.io/badge/PROJECT-DATA%20ANALYTICS-00D9A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-ACTIVE-00D9A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DATA-WORLD%20BANK-1F6FEB?style=for-the-badge"/></div>---
+<br/><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-Data%20Analytics-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/World%20Bank-Data-1F6FEB?style=for-the-badge"/><br/><br/>
+
+<a href="https://github.com/manoj22-jd/gdp-dashboard">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00E6A0?style=for-the-badge&logo=github&logoColor=black"/>
+</a></div>---
 
 <table>
 <tr>
-<td width="28%" valign="top"><div align="center">🌍 GDP
+<td width="30%" valign="top">🌐 GDP ANALYTICS
 
-DASHBOARD
+SYSTEM INFORMATION
 
-GLOBAL ECONOMY
-
-<img src="https://img.shields.io/badge/Analytics-Platform-00D9A0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-Powered-3776AB?style=flat-square&logo=python&logoColor=white"/></div>PROJECT INFORMATION
-
-- 📊 Economic Analytics
-- 🌍 Global GDP Data
-- 📈 Data Visualization
-- 🐍 Python Development
-- ⚡ Interactive Dashboard
+- Platform: Web Dashboard
+- Category: Data Analytics
+- Engine: Python
+- Interface: Streamlit
+- Processing: Pandas
+- Dataset: World Bank
 
 DATA COVERAGE
 
-1960 — 2022
+"1960 — 2022"
 
-DATA PROVIDER
+SYSTEM STATUS
 
-World Bank Open Data
+<img src="https://img.shields.io/badge/PROJECT-ACTIVE-00C853?style=flat-square"/></td>
+<td width="70%" valign="top">Welcome to GDP Dashboard
 
-"Explore Data" (https://data.worldbank.org/)
+Explore global economic data through an interactive GDP analytics platform.
+
+GDP Dashboard transforms historical economic datasets into visual insights, allowing users to select countries, filter years, compare GDP performance and analyze economic growth.
+
+Powered by Python, Streamlit and Pandas.
+
+PLATFORM OBJECTIVES
+
+- Understand global economic development.
+- Explore historical GDP trends.
+- Compare countries economically.
+- Analyze GDP changes over time.
+- Present economic information through interactive charts.
 
 </td>
-<td width="72%" valign="top">Welcome to GDP Dashboard
+</tr>
+</table>---
 
-Explore global economic contributions, historical GDP trends and country-level economic performance through an interactive analytics platform.
+📊 01. PROJECT OVERVIEW
 
-Powered by Python, Streamlit & Pandas
+GDP Dashboard is a Python-based interactive data visualization application that uses World Bank GDP datasets.
 
-PROJECT OVERVIEW
+It provides an intuitive interface for exploring Gross Domestic Product (GDP) across countries and years.
 
-GDP Dashboard transforms historical economic datasets into meaningful visual insights through interactive charts, country selection and customizable year ranges.
+The platform currently supports historical GDP analysis, country selection, year-range filtering, line-chart visualization and GDP growth metrics.
 
-PLATFORM HIGHLIGHTS
+⚡ 02. EXISTING FEATURES
 
-Category| Details
-Economic Indicator| GDP (Current US$)
+These features are implemented in the current source code.
+
+Feature| Description| Status
+🌍 GDP Dataset| World Bank economic data| Implemented
+📅 Year Selection| Select years from 1960–2022| Implemented
+🌐 Country Selection| Select multiple countries| Implemented
+📈 GDP Line Chart| Visualize GDP over time| Implemented
+📊 GDP Metrics| Display selected-year GDP| Implemented
+📉 Growth Ratio| Compare initial and final GDP| Implemented
+⚡ Data Caching| Streamlit data caching| Implemented
+
+📈 03. ANALYTICS ENGINE
+
+GDP OVER TIME
+
+The dashboard uses interactive line charts to display GDP trends across selected countries and years.
+
+COUNTRY COMPARISON
+
+Users can select multiple country codes and analyze their economic performance.
+
+GDP GROWTH METRICS
+
+The dashboard displays GDP values in billions of US dollars and calculates the ratio between the selected starting and ending years.
+
+Growth ratio formula:
+
+GDP Growth Ratio = Final GDP / Initial GDP
+
+Example: "2.00x" represents GDP twice the initial value.
+
+This is a ratio, not an annualized growth rate.
+
+🗺️ 04. DATASET INFORMATION
+
+WORLD BANK OPEN DATA
+
+Source: https://data.worldbank.org/
+
+Parameter| Value
+Dataset| Gross Domestic Product
+Indicator| GDP (Current US$)
+Indicator Code| NY.GDP.MKTP.CD
 Historical Coverage| 1960–2022
-Data Provider| World Bank
-Dashboard Framework| Streamlit
-Data Processing| Pandas
+Data Format| CSV
+Dataset File| "gdp_data.csv"
 
-</td>
-</tr>
-</table>---
+Note: GDP observations may be missing for particular countries and years.
 
-📊 PROJECT ANALYTICS
+🛠️ 05. TECHNOLOGY STACK
 
-<div align="center"><table>
-<tr>
-<td align="center" width="25%">🌍
+<div align="center"><img src="https://skillicons.dev/icons?i=python,git,github" /><br/><br/>
 
-Global
+<img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSV-DATA%20STORAGE-00A86B?style=for-the-badge"/></div>Technology| Purpose
+Python| Core programming
+Streamlit| Interactive web dashboard
+Pandas| Data manipulation and analysis
+CSV| Dataset storage
+Git| Version control
+GitHub| Project hosting
 
-Economic Data
+🖥️ 06. DASHBOARD PREVIEW
 
-</td>
-<td align="center" width="25%">📅
+<div align="center">GDP ANALYTICS INTERFACE
 
-63 Years
+<!-- Add actual dashboard screenshot below --><img src="assets/dashboard-preview.png" width="100%" alt="GDP Dashboard Preview"/></div>📁 07. PROJECT STRUCTURE
 
-Historical Coverage
-
-</td>
-<td align="center" width="25%">📈
-
-Interactive
-
-GDP Visualization
-
-</td>
-<td align="center" width="25%">⚡
-
-Python
-
-Analytics Engine
-
-</td>
-</tr>
-</table></div>---
-
-📈 ECONOMIC DATA TIMELINE
-
-<div align="center">GLOBAL GDP HISTORY
-
-1960 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2022
-       HISTORICAL ECONOMIC DATA
-
-       COUNTRY SELECTION
-              ↓
-       DATA PROCESSING
-              ↓
-       GDP ANALYSIS
-              ↓
-       INTERACTIVE CHARTS
-              ↓
-       ECONOMIC INSIGHTS
-
-Data Coverage: 1960–2022
-
-</div>---
-
-⚙️ CORE TECHNOLOGIES
-
-<table>
-<tr>
-<td width="50%" valign="top">TECHNOLOGY STACK
-
-Technology| Purpose
-Python| Core Programming
-Streamlit| Dashboard Interface
-Pandas| Data Processing
-CSV| Dataset
-Git| Version Control
-GitHub| Repository Hosting
-
-</td>
-<td width="50%" valign="top">TECHNOLOGY ICONS
-
-<div align="center"><img src="https://skillicons.dev/icons?i=python" width="55"/>
-<img src="https://skillicons.dev/icons?i=git" width="55"/>
-<img src="https://skillicons.dev/icons?i=github" width="55"/><br/><br/>
-
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/></div></td>
-</tr>
-</table>---
-
-🚀 PLATFORM FEATURES
-
-<table>
-<tr>
-<td width="50%">🌍 GLOBAL GDP ANALYSIS
-
-Explore historical GDP data from different countries.
-
-📅 YEAR RANGE FILTER
-
-Select the desired period for economic analysis.
-
-🌐 COUNTRY COMPARISON
-
-Select multiple countries and compare their GDP trends.
-
-</td>
-<td width="50%">📈 INTERACTIVE CHARTS
-
-Visualize GDP changes through line charts.
-
-📊 GDP METRICS
-
-View GDP values for selected years.
-
-⚡ DATA PERFORMANCE
-
-Use Streamlit caching for efficient data loading.
-
-</td>
-</tr>
-</table>---
-
-🖥️ DASHBOARD PREVIEW
-
-<div align="center">INTERACTIVE GDP ANALYTICS INTERFACE
-
-<!-- Add actual dashboard screenshot here -->Dashboard screenshot will be displayed here when added to the repository.
-
-</div>---
-
-📁 PROJECT ARCHITECTURE
-
-GDP-DASHBOARD/
+gdp-dashboard/
 │
 ├── data/
 │   └── gdp_data.csv
@@ -197,93 +147,84 @@ GDP-DASHBOARD/
 ├── LICENSE
 └── .gitignore
 
----
+🚀 08. INSTALLATION & SETUP
 
-💻 INSTALLATION & EXECUTION
-
-01 — Clone Repository
+STEP 1 — Clone Repository
 
 git clone https://github.com/manoj22-jd/gdp-dashboard.git
 
-02 — Open Project
+STEP 2 — Navigate to Project
 
 cd gdp-dashboard
 
-03 — Create Virtual Environment
+STEP 3 — Create Virtual Environment
 
 python -m venv venv
 
-04 — Activate Environment
+STEP 4 — Activate Environment
 
-Windows
+Windows:
 
 venv\Scripts\activate
 
-Linux / macOS
+Linux / macOS:
 
 source venv/bin/activate
 
-05 — Install Dependencies
+STEP 5 — Install Dependencies
 
 pip install -r requirements.txt
 
-06 — Run Dashboard
+STEP 6 — Run Application
 
 python -m streamlit run streamlit_app.py
 
-07 — Access Application
+STEP 7 — Open Dashboard
 
 http://localhost:8501
 
----
+🔮 09. FUTURE DEVELOPMENT ROADMAP
 
-📚 DATA SOURCE
+The following features are planned improvements and are not claimed as implemented.
 
-<div align="center">WORLD BANK OPEN DATA
+PHASE 1 — ADVANCED ANALYTICS
 
-<a href="https://data.worldbank.org/">
-<img src="https://img.shields.io/badge/WORLD%20BANK-OPEN%20DATA-1F6FEB?style=for-the-badge"/>
-</a></div>Dataset Information| Value
-Indicator| GDP (Current US$)
-Indicator Code| NY.GDP.MKTP.CD
-Coverage| 1960–2022
-File Format| CSV
-Provider| World Bank
+- [ ] Top 10 GDP Countries Ranking
+- [ ] GDP Per Capita Analysis
+- [ ] Country Comparison Dashboard
+- [ ] Advanced Economic Indicators
+- [ ] GDP Growth Percentage
+- [ ] Interactive World Map
 
-Some countries have missing values for certain years.
+PHASE 2 — INTELLIGENT ANALYTICS
 
----
+- [ ] Machine Learning GDP Forecasting
+- [ ] Economic Trend Prediction
+- [ ] Historical Pattern Analysis
+- [ ] Country Performance Insights
+- [ ] Economic Data Visualization
 
-⭐ NOTABLE PROJECTS
+PHASE 3 — PROFESSIONAL PLATFORM
 
-<div align="center"><a href="https://github.com/manoj22-jd/gdp-dashboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=manoj22-jd&repo=gdp-dashboard&theme=github_dark&hide_border=true" /></a></div>---
+- [ ] Premium Dark / Light Mode
+- [ ] Advanced Dashboard UI
+- [ ] PDF Report Export
+- [ ] Excel Report Export
+- [ ] Latest GDP Data Integration
+- [ ] Responsive Mobile Interface
 
-🔮 FUTURE DEVELOPMENT
+📌 10. PROJECT REPOSITORY
 
-- [ ] Interactive world GDP map
-- [ ] GDP per capita analytics
-- [ ] Country ranking system
-- [ ] Advanced country comparisons
-- [ ] Machine Learning GDP forecasting
-- [ ] PDF and Excel report exports
-- [ ] Latest economic data integration
-- [ ] Advanced economic analytics
+<div align="center"><a href="https://github.com/manoj22-jd/gdp-dashboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=manoj22-jd&repo=gdp-dashboard&theme=github_dark&hide_border=true" width="85%"/></a></div>📜 11. LICENSE
 
----
-
-📜 LICENSE
-
-This project includes a LICENSE file in its repository. Refer to that file for the applicable license terms.
+Refer to the repository's "LICENSE" file for the applicable license and usage conditions.
 
 ---
 
-<div align="center">🌍 GDP DASHBOARD
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00E6A0&center=true&vCenter=true&width=600&lines=EXPLORE+DATA;ANALYZE+THE+ECONOMY;DISCOVER+GLOBAL+INSIGHTS" />🌍 GDP DASHBOARD
 
-GLOBAL ECONOMIC INTELLIGENCE
+GLOBAL ECONOMIC DATA ANALYTICS
 
-EXPLORE DATA • ANALYZE TRENDS • DISCOVER INSIGHTS
-
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00D9A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GDP-ANALYTICS-00D9A0?style=for-the-badge"/>END OF TRANSMISSION
+"SYSTEM ONLINE • DATA PROCESSING • INSIGHTS GENERATED"
 
 </div>
